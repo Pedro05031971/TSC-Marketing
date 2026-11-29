@@ -88,3 +88,20 @@ Melhores Pins por impressões: 9, 9 e 8 (orgânicos). Os cliques não comprovam 
 
 ## Campanhas anteriores
 Nenhuma campanha anterior documentada no README original. Acrescentar registros recuperados quando houver evidência, sem apagar o histórico.
+
+## Ordem de execução CE-001-D02 — 29/11/2026
+
+Autorização do fundador recebida: produção dos quatro carrosséis e Reel, conferência oficial, identificação de IA, armazenamento exclusivo neste repositório e atualização do catálogo. Não autoriza publicação, agendamento, contatos externos, despesas, consumo Lovable ou alterações no TSC público.
+
+**Dependência:** pacote textual integral da Gerência de Marketing (Claude) ainda não localizado no repositório. Solicitação operacional: disponibilizar neste catálogo ou em arquivo Markdown referenciado aqui os textos por tela, roteiro Reel, legendas, hashtags, títulos e descrições Pinterest, links UTM, referências e status de aprovação. Não confundir propostas anteriores com a redação definitiva. Produção final compatibilizada e links de mídia permanecem pendentes.
+
+### Distribuição Pinterest (planejamento; quadros não criados externamente)
+| Peça | Data/hora Brasília | Quadro |
+|---|---|---|
+| P01 | 01/12 10h | Trabalhador Sem Complicação |
+| P02 | 02/12 18h | Salário e Descontos |
+| P03 | 03/12 12h | Crédito do Trabalhador |
+| P04 | 04/12 10h | FGTS |
+| P05 | 05/12 10h | Carteira de Trabalho Digital |
+
+Especificação proposta: quatro telas por carrossel (16 imagens de 1080 × 1350 px) e Reel MP4 1080 × 1920 px. Aprovação final do fundador pendente. Nenhuma autorização de publicação.
