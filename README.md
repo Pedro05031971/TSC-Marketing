@@ -1,3 +1,80 @@
+# TSC-Marketing — Catálogo operacional vigente
+
+**Atualizado em 29/11/2026 — revisão de conciliação CE-001-D02.** Esta seção substitui todos os estados de pendência de entrega no histórico abaixo. Fonte: árvore GitHub main conferida diretamente, 18/18 arquivos presentes. Commit de referência das mídias: `b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0`.
+
+**APROVAÇÃO VISUAL E COMERCIAL: concedida pelo fundador em 29/11/2026, nesta conversa, após apresentação das artes ajustadas. PUBLICAÇÃO E AGENDAMENTO: NÃO AUTORIZADOS.** Compatibilização final das legendas, hashtags e UTM do Claude ainda pendente; revisão textual final e teste de ingestão Metricool ainda pendentes. Não criar rascunhos externos sem autorização.
+
+## Semana 1 — calendário e distribuição vigentes
+
+| Peça | Data/hora Brasília | Quadro Pinterest | Formato | Arquivos | IA | Aprovação visual |
+|---|---|---|---|---|---|---|
+| P01 | 01/12/2026 10h | Trabalhador Sem Complicação | Carrossel | 5 JPG | Sim | 29/11/2026 |
+| P02 | 02/12/2026 18h | Salário e Descontos | Carrossel | 4 JPG | Sim | 29/11/2026 |
+| P03 | 03/12/2026 12h | Crédito do Trabalhador | Carrossel | 4 JPG | Sim | 29/11/2026 |
+| P04 | 04/12/2026 10h | FGTS | Reel | 1 MP4 | Sim | 29/11/2026 |
+| P05 | 05/12/2026 10h | Carteira de Trabalho Digital | Carrossel | 4 JPG | Sim | 29/11/2026 |
+
+## Links diretos de mídia (18 arquivos)
+
+Links fixados no commit de envio das mídias, derivados dos caminhos confirmados na árvore. Abertura HTTP e decodificação no Metricool não testadas. Dimensões/duração conforme pacote produzido, sem revalidação independente dos bytes remotos.
+
+### P01 — Trabalhador Sem Complicação
+
+- P01_01.jpg — JPG, 1080 × 1350 px, 222112 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P01_01.jpg
+- P01_02.jpg — JPG, 1080 × 1350 px, 183103 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P01_02.jpg
+- P01_03.jpg — JPG, 1080 × 1350 px, 216737 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P01_03.jpg
+- P01_04.jpg — JPG, 1080 × 1350 px, 201436 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P01_04.jpg
+- P01_05.jpg — JPG, 1080 × 1350 px, 214740 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P01_05.jpg
+
+### P02 — Salário e Descontos
+
+- P02_01.jpg — JPG, 1080 × 1350 px, 269378 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P02_01.jpg
+- P02_02.jpg — JPG, 1080 × 1350 px, 223966 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P02_02.jpg
+- P02_03.jpg — JPG, 1080 × 1350 px, 285658 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P02_03.jpg
+- P02_04.jpg — JPG, 1080 × 1350 px, 262335 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P02_04.jpg
+
+### P03 — Crédito do Trabalhador
+
+- P03_01.jpg — JPG, 1080 × 1350 px, 300313 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P03_01.jpg
+- P03_02.jpg — JPG, 1080 × 1350 px, 258220 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P03_02.jpg
+- P03_03.jpg — JPG, 1080 × 1350 px, 303763 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P03_03.jpg
+- P03_04.jpg — JPG, 1080 × 1350 px, 261099 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P03_04.jpg
+
+### P04 — FGTS
+
+- P04_reel.mp4 — MP4 H.264, 1080 × 1920 px, 24 s, 1014164 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P04_reel.mp4
+
+### P05 — Carteira de Trabalho Digital
+
+- P05_01.jpg — JPG, 1080 × 1350 px, 274008 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P05_01.jpg
+- P05_02.jpg — JPG, 1080 × 1350 px, 279078 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P05_02.jpg
+- P05_03.jpg — JPG, 1080 × 1350 px, 304043 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P05_03.jpg
+- P05_04.jpg — JPG, 1080 × 1350 px, 280603 bytes; IA: sim; aprovação visual: 29/11/2026.
+  https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/b30f71ed61fd8ed4bf5f2f2128eb680da52fcfe0/P05_04.jpg
+
+## Instrução vigente à Gerência de Marketing (Claude)
+
+Usar apenas os links acima, na ordem numérica de cada carrossel. As 18 mídias correspondem a cinco peças, não a variações. Compatibilizar textos, hashtags e UTM do pacote Claude com as artes efetivas: apresentar problemas e benefícios do serviço independente com IA por R$ 6,99, sem dicas de resolução individual. Não usar pautas antigas como textos finais. Documento textual informado: https://claude.ai/artifact/E5xxYCebTEPKSEFagPP6iy (não acessível ao Núcleo). Conferir mídias e compatibilidade em somente leitura. Não publicar, agendar, criar rascunhos, contratar serviços, consumir Lovable ou alterar o TSC público. Reportar resultados à Coordenação Geral para aprovação final.
+
+## Histórico preservado — registros anteriores, não usar como estado vigente
+
 # TSC-Marketing
 Biblioteca de materiais de divulgação do Trabalhador Sem Complicação.
 
