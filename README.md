@@ -105,3 +105,7 @@ Autorização do fundador recebida: produção dos quatro carrosséis e Reel, co
 | P05 | 05/12 10h | Carteira de Trabalho Digital |
 
 Especificação proposta: quatro telas por carrossel (16 imagens de 1080 × 1350 px) e Reel MP4 1080 × 1920 px. Aprovação final do fundador pendente. Nenhuma autorização de publicação.
+
+## Entrega visual CE-001-D02 — 29/11/2026
+
+Aprovação visual e comercial do fundador registrada na conversa. P01: 5 JPG; P02, P03 e P05: 4 JPG cada; P04: MP4 H.264 de 24 segundos. Imagens 1080 × 1350 px; vídeo 1080 × 1920 px. Todos produzidos com auxílio de IA. Arquivos separados e pacote ZIP preparado localmente; transferência binária ao GitHub ainda não concluída. Não há URLs raw de mídia verificadas. Não importar nem publicar até a disponibilização e autorização expressa. A íntegra do documento Claude https://claude.ai/artifact/E5xxYCebTEPKSEFagPP6iy não pôde ser acessada pelo Núcleo; compatibilização literal das legendas e UTM continua pendente. Calendário e quadros Pinterest preservados. Nenhuma publicação ou agendamento autorizado.
