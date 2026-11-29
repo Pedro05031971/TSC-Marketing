@@ -3,7 +3,7 @@ Biblioteca de materiais de divulgação do Trabalhador Sem Complicação.
 
 ## Catálogo central de campanhas — interface ChatGPT ↔ Claude
 
-Atualizado em 28/11/2026. Repositório exclusivo de marketing, separado do sistema TSC.
+Atualizado em 29/11/2026. Repositório exclusivo de marketing, separado do sistema TSC.
 
 ### Protocolo operacional
 - ChatGPT: produzir materiais e atualizar este catálogo a cada entrega, preservando campanhas anteriores e registrando versões.
@@ -17,22 +17,73 @@ Atualizado em 28/11/2026. Repositório exclusivo de marketing, separado do siste
 
 ## Campanha TSC-2026-12-01 — 1 a 5 de dezembro de 2026
 
-Situação: planejamento recuperado; aprovação de textos e materiais ainda não confirmada. Horários de Brasília.
+Situação: calendário preservado. Registro recuperado de aprovação dos textos, legendas, referências e cronograma em 28/11; versão literal aprovada e hashtags ainda não recuperadas. Aprovação final dos criativos e autorização de publicação continuam pendentes. Horários de Brasília.
 
 | ID | Data prevista | Tema / texto planejado | Formato previsto | Arquivo / dimensões / link direto | Origem IA | Revisão / aprovação | Publicação |
 |---|---|---|---|---|---|---|---|
-| 01 | 01/12/2026 10h | Conheça o TSC | Imagem | Pendente de entrega no GitHub | Sim, propostas geradas | Pendente / pendente | Não confirmada |
-| 02 | 02/12/2026 18h | Esse desconto no holerite pode? | Imagem | Pendente de entrega no GitHub | Sim, arte inicial gerada | Pendente / pendente | Não confirmada |
-| 03 | 03/12/2026 12h | Antes de contratar o Crédito do Trabalhador | Imagem | Pendente | A definir | Pendente / pendente | Não confirmada |
-| 04 | 04/12/2026 10h | FGTS não é desconto do seu salário | Reel | Pendente | A definir | Pendente / pendente | Não confirmada |
-| 05 | 05/12/2026 10h | Conferiu sua Carteira de Trabalho Digital? | Imagem | Pendente | A definir | Pendente / pendente | Não confirmada |
+| 01 | 01/12/2026 10h | Conheça o TSC | Carrossel | Pendente de entrega no GitHub | Sim, propostas geradas | Criativos pendentes / autorização final pendente | Não confirmada |
+| 02 | 02/12/2026 18h | Esse desconto no holerite pode? | Carrossel | Pendente de entrega no GitHub | Sim, arte inicial gerada | Criativos pendentes / autorização final pendente | Não confirmada |
+| 03 | 03/12/2026 12h | Antes de contratar o Crédito do Trabalhador | Carrossel | Pendente | A definir | Criativos pendentes / autorização final pendente | Não confirmada |
+| 04 | 04/12/2026 10h | FGTS não é desconto do seu salário | Reel | Pendente | A definir | Criativos pendentes / autorização final pendente | Não confirmada |
+| 05 | 05/12/2026 10h | Conferiu sua Carteira de Trabalho Digital? | Carrossel | Pendente | A definir | Criativos pendentes / autorização final pendente | Não confirmada |
 
 ### Textos, legendas e hashtags aprovados
-Nenhuma versão aprovada comprovada até o momento. Registrar cada versão por ID acima, sem substituir o histórico de aprovações.
+Registro recuperado: textos, legendas, referências e cronograma aprovados em 28/11/2026; a íntegra da versão aprovada e as hashtags não estão disponíveis nesta conferência. Não substituir por redação nova identificada como aprovada. Abaixo, pautas e hashtags propostas para conferência com a versão aprovada (não autorizam publicação).
 
 Destino institucional: https://trabalhadorsemcomplicacao.com.br/
 
+### Pautas de produção — proposta editorial, não transcrição da versão aprovada
+
+Formato proposto para carrosséis: 4 telas, 1080 × 1350 px, PNG/JPEG. Reel: 1080 × 1920 px, MP4. Dimensões são especificações, não arquivos entregues.
+
+**01 — Institucional**
+- Telas: Conheça o Trabalhador Sem Complicação | Crédito do Trabalhador e CTPS Digital | FGTS, salário e descontos | Entenda. Confira. Saiba o que fazer.
+- Legenda proposta: Dúvidas sobre assuntos do trabalho? Conheça o TSC, serviço independente de orientação com IA. Atendimento individual por R$ 6,99. Acesse o site.
+- Hashtags propostas: #TrabalhadorSemComplicacao #CLT #CarteiraDeTrabalho #FGTS
+
+**02 — Holerite**
+- Telas: Esse desconto no holerite pode? | Identifique o lançamento | Confira os comprovantes | Saiba qual próximo passo tomar.
+- Legenda proposta: Encontrou um desconto que não reconhece? O TSC ajuda a organizar sua dúvida e identificar o próximo passo. Atendimento individual por R$ 6,99.
+- Hashtags propostas: #Holerite #Salario #Descontos #TrabalhadorSemComplicacao
+
+**03 — Crédito do Trabalhador**
+- Telas: Antes de contratar o Crédito do Trabalhador | Confira as condições da proposta | Observe o impacto das parcelas no orçamento | Entenda antes de decidir.
+- Legenda proposta: Antes de contratar, confira as condições e o custo total da proposta. Se tiver dúvidas sobre sua situação, conheça a orientação individual do TSC por R$ 6,99. Não oferecemos empréstimos.
+- Hashtags propostas: #CreditoDoTrabalhador #Consignado #EducacaoFinanceira #TrabalhadorSemComplicacao
+
+**04 — FGTS (Reel)**
+- Roteiro proposto: FGTS não é desconto do seu salário | Confira seus depósitos | Dúvidas sobre seu extrato? | Conheça o TSC.
+- Legenda proposta: Tem dúvidas sobre os depósitos do FGTS? Conheça o TSC e identifique o próximo passo com orientação individual por R$ 6,99.
+- Hashtags propostas: #FGTS #TrabalhadorCLT #DireitosDoTrabalhador #TrabalhadorSemComplicacao
+- Revisão jurídica e conferência das referências antes de aprovar o material.
+
+**05 — CTPS Digital**
+- Telas: Conferiu sua Carteira de Trabalho Digital? | Veja os dados do vínculo | Identifique possíveis divergências | Saiba o que fazer.
+- Legenda proposta: Encontrou informações divergentes na Carteira de Trabalho Digital? Conheça o TSC. Atendimento individual por R$ 6,99.
+- Hashtags propostas: #CTPSDigital #CarteiraDeTrabalhoDigital #CLT #TrabalhadorSemComplicacao
+
+Destino de todas as peças: https://trabalhadorsemcomplicacao.com.br/
+Rodapé proposto: Orientação independente com IA. Atendimento individual R$ 6,99.
+Materiais visuais e URLs diretas: não disponibilizados nesta entrega. Não importar rascunhos no Metricool como materiais finais.
+
+## Indicadores de divulgação — Pinterest
+Fonte: capturas do Pinterest Analytics fornecidas pelo responsável em 29/11/2026 às 06h46–06h47 (Brasília). Período exibido: 30/10/2026 a 29/11/2026.
+
+| Indicador | Pinterest Analytics (direto) | Metricool |
+|---|---:|---|
+| Impressões | 64 | Sem dados sincronizados confirmados |
+| Engajamentos | 17 | Sem dados sincronizados confirmados |
+| Cliques de saída | 6 | Sem dados sincronizados confirmados |
+| Salvamentos | 0 | Sem dados sincronizados confirmados |
+| Público total | 2 | Sem dados sincronizados confirmados |
+| Público engajado | 2 | Sem dados sincronizados confirmados |
+| Taxa de engajamento calculada | 26,56% | Não aferida |
+| Taxa de cliques de saída calculada | 9,38% | Não aferida |
+
+Melhores Pins por impressões: 9, 9 e 8 (orgânicos). Os cliques não comprovam visitantes únicos nem vendas. Métricas de público podem ter atraso; dados diários registrados em UTC. Marco para comparação posterior; não há série semanal comparável confirmada.
+
 ### Histórico de entregas
+- 29/11/2026: formatos 01, 02, 03 e 05 corrigidos para carrossel; 04 mantido como Reel. Comunicação via GitHub e conexão Claude–Instagram/Pinterest via Metricool validadas segundo a Coordenação Geral. Indicadores diretos do Pinterest registrados separadamente dos dados Metricool. Pautas propostas registradas, sem substituir a versão aprovada. Nenhuma autorização de publicação concedida.
 - 28/11/2026: catálogo inicial estruturado. Infraestrutura Claude–Metricool homologada segundo a Coordenação Geral; nenhuma publicação autorizada por este registro. Propostas institucionais e arte inicial de holerite produzidas fora do repositório, ainda sem links públicos verificados.
 
 ## Campanhas anteriores
