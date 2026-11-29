@@ -109,3 +109,31 @@ Especificação proposta: quatro telas por carrossel (16 imagens de 1080 × 1350
 ## Entrega visual CE-001-D02 — 29/11/2026
 
 Aprovação visual e comercial do fundador registrada na conversa. P01: 5 JPG; P02, P03 e P05: 4 JPG cada; P04: MP4 H.264 de 24 segundos. Imagens 1080 × 1350 px; vídeo 1080 × 1920 px. Todos produzidos com auxílio de IA. Arquivos separados e pacote ZIP preparado localmente; transferência binária ao GitHub ainda não concluída. Não há URLs raw de mídia verificadas. Não importar nem publicar até a disponibilização e autorização expressa. A íntegra do documento Claude https://claude.ai/artifact/E5xxYCebTEPKSEFagPP6iy não pôde ser acessada pelo Núcleo; compatibilização literal das legendas e UTM continua pendente. Calendário e quadros Pinterest preservados. Nenhuma publicação ou agendamento autorizado.
+
+
+## Entrega de mídias — CE-001-D02 — 29/11/2026
+
+**Estado vigente:** 18/18 arquivos confirmados na árvore GitHub main, substituindo o estado de transferência pendente dos registros anteriores. Aprovação visual/comercial concedida pelo fundador; publicação e agendamento NÃO autorizados. Dimensões e duração conforme pacote de produção, ainda sem revalidação independente dos bytes remotos. Links raw derivados dos caminhos confirmados; teste HTTP/decodificação pelo Metricool pendente. Compatibilização integral das legendas e UTM do Claude ainda pendente. Não usar legendas antigas como definitivas. Todos os materiais visuais produzidos com auxílio de IA.
+
+| Arquivo | Formato | Dimensões | Bytes | URL direta |
+|---|---|---|---:|---|
+| P01_01.jpg | JPG | 1080 × 1350 | 222112 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P01_01.jpg) |
+| P01_02.jpg | JPG | 1080 × 1350 | 183103 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P01_02.jpg) |
+| P01_03.jpg | JPG | 1080 × 1350 | 216737 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P01_03.jpg) |
+| P01_04.jpg | JPG | 1080 × 1350 | 201436 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P01_04.jpg) |
+| P01_05.jpg | JPG | 1080 × 1350 | 214740 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P01_05.jpg) |
+| P02_01.jpg | JPG | 1080 × 1350 | 269378 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P02_01.jpg) |
+| P02_02.jpg | JPG | 1080 × 1350 | 223966 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P02_02.jpg) |
+| P02_03.jpg | JPG | 1080 × 1350 | 285658 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P02_03.jpg) |
+| P02_04.jpg | JPG | 1080 × 1350 | 262335 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P02_04.jpg) |
+| P03_01.jpg | JPG | 1080 × 1350 | 300313 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P03_01.jpg) |
+| P03_02.jpg | JPG | 1080 × 1350 | 258220 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P03_02.jpg) |
+| P03_03.jpg | JPG | 1080 × 1350 | 303763 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P03_03.jpg) |
+| P03_04.jpg | JPG | 1080 × 1350 | 261099 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P03_04.jpg) |
+| P04_reel.mp4 | MP4 (24 s, conforme produção) | 1080 × 1920 | 1014164 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P04_reel.mp4) |
+| P05_01.jpg | JPG | 1080 × 1350 | 274008 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P05_01.jpg) |
+| P05_02.jpg | JPG | 1080 × 1350 | 279078 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P05_02.jpg) |
+| P05_03.jpg | JPG | 1080 × 1350 | 304043 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P05_03.jpg) |
+| P05_04.jpg | JPG | 1080 × 1350 | 280603 | [Mídia](https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/main/P05_04.jpg) |
+
+Ordem dos carrosséis: sufixos numéricos ascendentes. P01: 5 telas; P02/P03/P05: 4 telas cada; P04: Reel. Manter calendário de 1 a 5/12 e quadros Pinterest já registrados. Diretriz comercial aprovada: apresentar problemas e valor do atendimento R$ 6,99, sem oferecer análise individual ou passo a passo gratuitamente. Claude: conferir abertura dos links, compatibilizar o pacote textual definitivo com estas artes e apresentar para deliberação; não publicar nem agendar.
