@@ -1,5 +1,26 @@
 # TSC-Marketing — Catálogo operacional vigente
 
+## CE-001-D06 — ENTREGA VIGENTE E LIBERADA PARA EXECUÇÃO — 30/11/2026
+
+Fundador autorizou a correção comercial das publicações agendadas e antigas. Os seis arquivos D06 foram enviados pelo fundador e confirmados na árvore GitHub main. Este registro supera a pendência de upload do histórico. Originais preservados. Abertura HTTP, decodificação e ingestão dos novos arquivos ainda devem ser validadas pelo Claude; o Núcleo confirmou nomes e tamanhos na árvore, não a reprodução remota.
+
+### Substituições no Instagram (somente mídia indicada; manter demais telas e ordem)
+
+| Original | Nova versão | Bytes | URL direta |
+|---|---|---:|---|
+| P01_01.jpg | D06_P01_01.jpg | 262812 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P01_01.jpg |
+| P01_05.jpg | D06_P01_05.jpg | 235353 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P01_05.jpg |
+| P02_04.jpg | D06_P02_04.jpg | 323537 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P02_04.jpg |
+| P03_04.jpg | D06_P03_04.jpg | 266065 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P03_04.jpg |
+| P04_reel.mp4 | D06_P04_reel.mp4 | 1335139 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P04_reel.mp4 |
+| P05_04.jpg | D06_P05_04.jpg | 336750 | https://raw.githubusercontent.com/Pedro05031971/TSC-Marketing/63a60fa7cc4496800e104546f4ec217a03e0cdae/D06_P05_04.jpg |
+
+### Execução autorizada
+- P01: substituir apenas primeira e quinta telas; P02, P03, P05: substituir apenas quarta tela; P04: substituir Reel. Validar conteúdo, ordem, proporções e ingestão antes de efetivar. Corrigir legendas para chamada clara “Acesse o link na bio”, aplicar diretriz comercial aprovada, conferir preço R$ 6,99, identificação IA e funcionamento da URL da bio. Preservar os cinco horários Brasília e publicação automática; não duplicar agendamentos; conferir estado final e reportar. Se ferramenta impedir edição, não excluir ou cancelar automaticamente sem plano seguro de substituição e confirmação de que não haverá duplicidade ou perda de agendamento. 
+- Instagram já publicado: inventariar posts com botão ilustrativo, corrigir legendas quando tecnicamente possível, incluir instrução clara de acesso pelo link da bio; se imagem não puder ser trocada, apresentar lista de republicações necessárias com métricas existentes, sem excluir nem arquivar automaticamente. Confirmar se bio possui link funcional; se alteração exigir acesso do fundador, reportar.
+- Pinterest: preservar cinco agendamentos, mídias originais e UTM; não substituir por artes específicas do Instagram que dizem “link na bio”.
+- Manter condições de validação documental e ausência de impedimento jurídico da autorização operacional anterior. Sem gastos, anúncios pagos, alterações no TSC público ou créditos Lovable. Não declarar alteração executada sem comprovação do Metricool. Reportar agendamentos atualizados e correções antigas efetivamente realizadas, além de bloqueios.
+ 
 ## CE-001-D06 — Correção de direcionamento comercial — 30/11/2026
 
 Fundador autorizou corrigir peças agendadas e já publicadas no Instagram que simulam botões sem clique funcional. Usar chamada textual “Acesse o link na bio” e conferir URL funcional no perfil; corrigir legendas antigas quando permitido; identificar posts que exigem republicação, preservar histórico e métricas, não excluir sem decisão específica. Pinterest mantém links de destino e mídias anteriores, salvo defeito comprovado. Stories futuros usar adesivo nativo de link quando disponível, sem custo. Pacote local de revisão preparado, upload binário ainda pendente: D06_P01_01.jpg, D06_P01_05.jpg, D06_P02_04.jpg, D06_P03_04.jpg, D06_P04_reel.mp4, D06_P05_04.jpg. Arquivos D06 são versões separadas, não substituir originais no GitHub. Não usar links presumidos; aguardar confirmação de upload e conferência do catálogo. Claude pode desde já inventariar posts publicados, verificar possibilidade de editar legendas e verificar bio e adequação das legendas; preservar calendário e evitar duplicação. Não declarar alteração de mídia realizada sem confirmação. Sem publicidade paga, despesas ou alterações no TSC público.
