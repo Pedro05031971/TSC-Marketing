@@ -1,3 +1,9 @@
+## Semana 2 — 07 a 11/12/2026
+[Catálogo da Semana 2](SEMANA-2-2026-12-07.md) — 29 mídias presentes na árvore no commit c10d18401e6fb0b8445448a052315a74409252a2; textos, legendas, quadros e UTMs. Aprovação integral pendente, não agendar/publicar. Capa descontos aprovada, demais artes para avaliação. Preservar histórico Semana 1.
+
+
+---
+
 # TSC-Marketing — Catálogo operacional vigente
 
 ## Validação do link da bio Instagram — 30/11/2026, 15h13 (Brasília)
